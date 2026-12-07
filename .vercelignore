@@ -1,0 +1,14 @@
+*
+!package.json
+!package-lock.json
+!next.config.ts
+!tsconfig.json
+!postcss.config.mjs
+!eslint.config.mjs
+!scripts/
+!scripts/next-cache.mjs
+!scripts/next-cache.d.mts
+!src/
+!src/**
+!public/
+!public/**

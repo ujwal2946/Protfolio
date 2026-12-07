@@ -1,0 +1,41 @@
+{
+  "tool": "Built-in image_gen",
+  "assets": [
+    {
+      "file": "public/media/projects/olist-analytics.webp",
+      "prompt": "Use case: stylized-concept. Create one landscape 16:9 portfolio project illustration for Olist E-Commerce Analytics: a miniature cream parcel with a small silver shopping cart and three sage-green ascending bar-chart columns. Premium tactile 3D studio render, muted sage-green seamless background and floor, brushed silver and ivory objects, soft directional light and realistic shadows, three-quarter isometric view, generous margins, centered composition. Match a refined portfolio collection of physical objects on sage backgrounds. No text, labels, numbers, logos, interface screenshots, or watermark. This is a conceptual project illustration."
+    },
+    {
+      "file": "public/media/projects/covid-analytics.webp",
+      "prompt": "Use case: stylized-concept. Asset: one landscape 16:9 portfolio project illustration. Premium tactile 3D studio render on a muted sage-green seamless background and floor, brushed silver and ivory objects with sage accents, soft directional lighting, realistic shadows, three-quarter isometric view, centered composition with generous margins. Same style as a collection of physical miniatures on sage backgrounds. No text, numbers, logos, watermark, or screenshot. Project: COVID-19 Data Analysis. Subject: a small ivory globe with fine sage continents, a single stylized sage virus particle, and a silver magnifying glass."
+    },
+    {
+      "file": "public/media/projects/tesla-stock-analysis.webp",
+      "prompt": "Use case: stylized-concept. Asset: one landscape 16:9 portfolio project illustration. Premium tactile 3D studio render on a muted sage-green seamless background and floor, brushed silver and ivory objects with sage accents, soft directional lighting, realistic shadows, three-quarter isometric view, centered composition with generous margins. Same style as a collection of physical miniatures on sage backgrounds. No text, numbers, logos, watermark, or screenshot. Project: Tesla Stock Financial Analysis. Subject: a miniature unbranded silver electric sedan next to a physical sage-green stock candlestick chart on a cream plinth."
+    },
+    {
+      "file": "public/media/projects/smart-pg-finder.webp",
+      "prompt": "Use case: stylized-concept. Asset: one landscape 16:9 portfolio project illustration. Premium tactile 3D studio render on a muted sage-green seamless background and floor, brushed silver and ivory objects with sage accents, soft directional lighting, realistic shadows, three-quarter isometric view, centered composition with generous margins. Same style as a collection of physical miniatures on sage backgrounds. No text, numbers, logos, watermark, or screenshot. Project: Smart PG Finder. Subject: a miniature ivory apartment building with sage windows, a large sage location pin, and a small silver house key."
+    },
+    {
+      "file": "public/media/projects/resume-to-portfolio.webp",
+      "prompt": "Use case: stylized-concept. Asset: one landscape 16:9 portfolio project illustration. Premium tactile 3D studio render on a muted sage-green seamless background and floor, brushed silver and ivory objects with sage accents, soft directional lighting, realistic shadows, three-quarter isometric view, centered composition with generous margins. Same style as a collection of physical miniatures on sage backgrounds. No text, numbers, logos, watermark, or screenshot. Project: Resume to Portfolio. Subject: a cream resume document with abstract blank raised lines flowing through a sage arrow into a miniature silver desktop screen with three blank cream portfolio cards."
+    },
+    {
+      "file": "public/media/projects/pokemon-analysis.webp",
+      "prompt": "Use case: stylized-concept. Asset: one landscape 16:9 portfolio project illustration. Premium tactile 3D studio render on a muted sage-green seamless background and floor, brushed silver and ivory objects with sage accents, soft directional lighting, realistic shadows, three-quarter isometric view, centered composition with generous margins. Same style as a collection of physical miniatures on sage backgrounds. No text except any explicitly specified numeral, no logos, no watermark, no interface screenshot. Project: Pokémon Data Analysis. Subject: a sage-and-ivory Poké Ball beside three physical bar-chart columns and a small silver magnifying glass."
+    },
+    {
+      "file": "public/media/projects/student-mark-prediction.webp",
+      "prompt": "Use case: stylized-concept. Asset: one landscape 16:9 portfolio project illustration. Premium tactile 3D studio render on a muted sage-green seamless background and floor, brushed silver and ivory objects with sage accents, soft directional lighting, realistic shadows, three-quarter isometric view, centered composition with generous margins. Same style as a collection of physical miniatures on sage backgrounds. No text except any explicitly specified numeral, no logos, no watermark, no interface screenshot. Project: Student Mark Prediction. Subject: an ivory open study notebook with abstract blank raised lines, a sage graduation cap, a silver pencil and three small ascending chart blocks."
+    },
+    {
+      "file": "public/media/projects/number-guessing-game.webp",
+      "prompt": "Use case: stylized-concept. Asset: one landscape 16:9 portfolio project illustration. Premium tactile 3D studio render on a muted sage-green seamless background and floor, brushed silver and ivory objects with sage accents, soft directional lighting, realistic shadows, three-quarter isometric view, centered composition with generous margins. Same style as a collection of physical miniatures on sage backgrounds. No text except any explicitly specified numeral, no logos, no watermark, no interface screenshot. Project: Number Guessing Game. Subject: three chunky ivory game tiles bearing only the numerals 2, 5 and 8, a large sage question mark, and a small silver dice."
+    },
+    {
+      "file": "public/media/projects/personal-portfolio.webp",
+      "prompt": "Use case: stylized-concept. Asset: one landscape 16:9 portfolio project illustration. Premium tactile 3D studio render on a muted sage-green seamless background and floor, brushed silver and ivory objects with sage accents, soft directional lighting, realistic shadows, three-quarter isometric view, centered composition with generous margins. Same style as a collection of physical miniatures on sage backgrounds. No text except any explicitly specified numeral, no logos, no watermark, no interface screenshot. Project: Personal Portfolio. Subject: an elegant miniature silver desktop monitor showing abstract cream portfolio cards and a sage profile circle, with a small cream envelope and a sage play triangle."
+    }
+  ]
+}
